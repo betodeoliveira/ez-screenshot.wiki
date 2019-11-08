@@ -1,8 +1,6 @@
-Welcome to the Ez Screenshot wiki!
+Ez Screenshot works on Unity 2017.1 or higher.
 
 # Quick Start
-
-Ez Screenshot works on Unity 2017.1 or higher.
 
 To open the Ez Screenshot window go to Window/Ez Screenshot/Open.
 
