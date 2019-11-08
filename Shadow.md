@@ -1,0 +1,1 @@
+Creates a shadow of the GameView or Mockup.
