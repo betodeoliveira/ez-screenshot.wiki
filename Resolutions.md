@@ -1,0 +1,1 @@
+The screenshot size will be the values that you set to the variable **Screenshot Size**. The values of **GameView Size** and **Mockup Size** must be smaller than the **Screenshot Size**.
