@@ -1,0 +1,1 @@
+Backgrounds are the perfect way to give more identity to your screenshots. Add as many colors as you need to create beautiful results.
