@@ -1,0 +1,1 @@
+You can select a mockup to be part of your screenshot.
